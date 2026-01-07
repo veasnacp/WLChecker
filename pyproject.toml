@@ -9,6 +9,7 @@ dependencies = [
     "googletrans>=4.0.2",
     "pillow>=12.0.0",
     "python-dotenv>=1.2.1",
+    "pyzbar>=0.1.9",
     "telethon>=1.42.0",
 ]
 

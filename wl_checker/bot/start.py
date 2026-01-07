@@ -6,11 +6,11 @@ import re
 
 import telethon.tl.types as tp
 from PIL import Image
+from pyzbar.pyzbar import decode
 from telethon import Button, TelegramClient, events, functions, utils
 from telethon.extensions import html, markdown
 from telethon.tl.types import BotCommand, User
 
-# from pyzbar.pyzbar import decode
 try:
     from googletrans import Translator
 except ImportError:
