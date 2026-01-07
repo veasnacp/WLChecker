@@ -1,0 +1,49 @@
+services:
+  - type: worker
+    name: telethon-bot
+    runtime: python
+    # Render automatically detects uv.lock and uses uv
+    buildCommand: uv sync
+    startCommand: uv run bot.py
+    envVars:
+      # --- Telegram Credentials ---
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: SESSION_STRING
+        sync: false
+
+      # --- WL Configuration ---
+      - key: WEB_APP_URL
+        sync: false
+      - key: WL_PUBLIC_URL
+        sync: false
+      - key: WL_PRIVATE_API_PATH
+        sync: false
+      - key: WL_COOKIE
+        sync: false
+      - key: VERCEL_PUBLIC_URL
+        sync: false
+
+      # --- Permission Lists ---
+      - key: ADMIN
+        sync: false
+      - key: ADMIN_ID
+        sync: false
+      - key: WL_MEMBERS_LIST
+        sync: false
+      - key: WL_ALLOWED_MEMBERS
+        sync: false
+      - key: CONTAINER_CONTROLLER_LIST
+        sync: false
+
+      # --- Bot Configuration ---
+      - key: BOT_STATUS
+        sync: false
+
+      # --- System ---
+      - key: PYTHON_VERSION
+        value: 3.12
